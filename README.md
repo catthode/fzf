@@ -36,11 +36,13 @@ Catthode is a high-contrast, retro-futuristic theme designed for prolonged shell
 
 ## 📦 Installation
 
-To use Catthode with fzf, you need to set the `FZF_DEFAULT_OPTS` environment variable.
+To use Catthode with fzf, set the `FZF_DEFAULT_OPTS` environment variable. The
+[`themes`](themes) directory contains ready-to-source snippets for common shells.
 
 ### Bash / Zsh
 
-Add the following to your `.bashrc` or `.zshrc`:
+Source [`themes/catthode.sh`](themes/catthode.sh) from your `.bashrc` or `.zshrc`,
+or add the following directly:
 
 ```bash
 export FZF_DEFAULT_OPTS=$FZF_DEFAULT_OPTS'
@@ -55,7 +57,8 @@ export FZF_DEFAULT_OPTS=$FZF_DEFAULT_OPTS'
 
 ### Fish
 
-Add the following to your `config.fish`:
+Source [`themes/catthode.fish`](themes/catthode.fish) once from `config.fish`,
+or add the following directly:
 
 ```fish
 set -Ux FZF_DEFAULT_OPTS "$FZF_DEFAULT_OPTS
@@ -75,6 +78,18 @@ After editing your configuration file, restart your shell or source the file:
 ```bash
 source ~/.zshrc  # or ~/.bashrc
 ```
+
+### Nushell
+
+Add [`themes/catthode.nu`](themes/catthode.nu) to `config.nu`.
+
+### PowerShell
+
+Add [`themes/catthode.ps1`](themes/catthode.ps1) to your PowerShell profile.
+
+### Plain option fragment
+
+For tools that source a plain fzf option file, use [`themes/catthode.rc`](themes/catthode.rc).
 
 ## 🛠️ Customize
 
